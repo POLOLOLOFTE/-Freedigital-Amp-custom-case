@@ -55,3 +55,8 @@ it need some kind of precision: around 0.2mm; and it's raccomanded to use suppor
 | **3D Printed Parts**<br>(Main Body, Top, Front Panel) | Main (biggest) body is obligatory. The top piece enables stackability. The front panel allows for customization. Quantity: 3/4 | 20$ | [#Printing-legion](https://hackclub.enterprise.slack.com/archives/C083P4FJM46/p1795448986159809) |
 | **Brass Heat-Set Inserts**<br>M3 x 5mm x 4mm | For make the screw stick to the plastic without making 3d treath. Quantity: 1 | 10.28$ | [Amazon](https://www.amazon.it/gp/product/B0CDH36ZMX/ref=ox_sc_act_title_6?smid=A2LZ0UUKEAXYKL&psc=1) |
 | **M3 Screws**<br>Length: 5-6mm (~1/4" - 1/5") | For securing the pcb into the case. Quantity: 1 | 12.09$ | [Amazon](https://www.amazon.it/Bulloni-Svasata-Rondelle-Piatta-Argento/dp/B0DQCY4MZ4/ref=asc_df_B0DQCXTXH8?mcid=033ca1d5b3cc37daa03374bbd1457055&tag=googshopit-21&linkCode=df0&hvadid=730819299271&hvpos=&hvnetw=g&hvrand=6691180352044797796&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9050654&hvtargid=pla-2406328419065&hvocijid=6691180352044797796-B0DQCXTXH8-&hvexpln=0&th=1) |
+
+
+**TEMPORALY MESSAGE TO THE REVIEWER**
+
+I KNOW THAT THE BOM TABLE IN HALF LIFE IS DIFFERENT BUT I HAD TO CHANGE THE LINK OF THE PARTS BECAUSE NOW IT POINTS TO THE MESAGE IN THE CHANNEL
